@@ -5,7 +5,7 @@ Copyright (C) 2018 Empire of Slop <https://empireofslop.tumblr.com/>
 Everyone is permitted to copy and distribute verbatim copies of this Software 
 Requirements Specification document, but changing it is not allowed. A copy of this 
 open source software SRS document can be found online at 
-<https://github.com/dijitlalchemy/LWTC/>. This SRS Document is protected under the 
+<https://github.com/dijitlalchemy/LWTC/wiki/SRS>. This SRS Document is protected under the 
 LWTC EOSDA License. A copy of this license can be found online at 
 <https://github.com/dijitlalchemy/LWTC/>.
 
