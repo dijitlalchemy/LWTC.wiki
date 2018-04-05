@@ -1,4 +1,4 @@
-EOS DIJITLALCHEMY SOFTWARE REQUIREMENTS SPECIFICATION(SRS) for LWTC
+# EOS DIJITLALCHEMY SOFTWARE REQUIREMENTS SPECIFICATION(SRS) for LWTC
 Version 1, Mar 25th, 2018 
 Copyright (C) 2018 Empire of Slop <https://empireofslop.tumblr.com/>
 
@@ -9,7 +9,7 @@ open source software SRS document can be found online at
 LWTC EOSDA License. A copy of this license can be found online at 
 <https://github.com/dijitlalchemy/LWTC/>.
 
-Software Requirements Specification for:
+## Software Requirements Specification for:
 
 		LoGun Weapon Tracking Cloud(LWTC) v1.0
 		Copyright (c) 2018 Gary Wetter
@@ -18,7 +18,7 @@ Software Requirements Specification for:
 Prepared by: Gary Wetter
 
 
-Table of Contents
+## Table of Contents
 
 1. Introduction 
 2. Overall description 
@@ -26,14 +26,14 @@ Table of Contents
 4. Prioritization and Release Plan
 
 
-Revision History
+## Revision History
 This is a working document, it will change periodically.
 1. Initial Release: April 4th, 2018 by Gary Wetter.
 
 
+## 1. Introduction
 
-1. Introduction
-1.1 Purpose
+### 1.1 Purpose
 The purpose of this document is to present a detailed description of the requirements for 
 the open-source software LoGun Weapon Tracking Cloud(LWTC) v1.0. This document is primarily 
 intended for users of the software and also potential developers and manufacturers and 
@@ -45,7 +45,7 @@ the required hardware, system constraints, interface and interactions with other
 applications, tools, hardware, and systems. It will illustrate the purpose and complete 
 declaration for the development of the entire system.
 
-1.2 Scope
+### 1.2 Scope
 The LoGun Weapon Tracking Cloud(LWTC), is an OEM/AM weapon tracking system that allows
 guns to be tracked by law enforcement, with the aim of preventing potential shootings
 in safe zones.
@@ -91,7 +91,7 @@ This new technology will help save lives, create jobs, raise the cost of weapons
 improve the response time of first responders, provide a new level of security 
 intelligence from theft of products to the safety of human lives.
 
-1.3 Definitions, acronyms, and abbreviations
+### 1.3 Definitions, acronyms, and abbreviations
 
 User Someone who interacts with the system
 Admin/Administrator System administrator who is given specific permission for managing and 
@@ -100,14 +100,14 @@ Weapon Owner Someone who has a weapon with an OEM/AM RFID chip in place.
 Stakeholder Any person who has interaction with the system who is not a developer.
 ...
 
-2. Overall description
+## 2. Overall description
 This section will give an overview of the whole system. The system will be explained in 
 its context to show how the system interacts with other systems and introduce the basic 
 functionality of it. It will also describe what type of stakeholders that will use the 
 system and what functionality is available for each type. At last, the constraints and 
 assumptions for the system will be presented.
 
-2.1 Product perspective
+### 2.1 Product perspective
 This system will consist of many parts: one monolithic information software system with 
 integration into pre-existing software systems, hardware, and eventual features like 
 mobility. 
@@ -115,7 +115,7 @@ mobility.
 The system will be used to track, alert and view information while being able to manage 
 the information and the system as a whole.
 
-2.2 Product functions
+### 2.2 Product functions
 With the core software system, based on certain criteria, certain users will be able to 
 receive alerts, some users will be allowed to receive alerts and conduct weapon tracking, 
 some users will be able to maintain weapon and RFID registration, and other users will be 
@@ -129,7 +129,7 @@ trace that information to a piece of paper or word-of-mouth, but the last known 
 had system access and viewed or received an alert will be a pinch-point during a quality 
 assurance inquiry. 
 
-2.3 User characteristics
+### 2.3 User characteristics
 There are many types of users that interact with the system: users of the alerts and tracking, 
 weapon owners, LoGun registration centers, administrators and monitors. 
 All of these types of users has different use of the system so each of them has their 
@@ -143,7 +143,7 @@ weapons they are carrying off-duty, and also tag them as on off-duty officer.
 There are other overlaps, which will be handled in similar fashion and we will note them 
 as we go...
 
-2.4 Constraints
+### 2.4 Constraints
 The core system is constrained by the system interface to RFID/GPS navigation 
 systems within the RFID chips. Since there are multiple systems and multiple RFID 
 manufacturers, the interface will most likely not be the same for every one of them. 
@@ -152,21 +152,21 @@ Also, there may be a difference between what navigation features each of them pr
 More research will have to be done into choosing a suitable RFID chip - for now we will 
 create an arbitrary RFID chip for the development of the system.
 
-2.5  Dependencies and Assumptions
+### 2.5  Dependencies and Assumptions
 One assumption about the product is that it will always be used on technologies that 
 have enough performance. If the chosen desktop computer, 
 does not have enough hardware resources available for the application, 
 for example the users might have allocated them with other applications. There may be 
 scenarios where the application does not work as intended or even at all.
 
-2.6 Apportioning of Requirements
+### 2.6 Apportioning of Requirements
 In the case that the project is delayed, there will be some requirements that could be 
 transferred to the next version of the system build. We will decide those details 
 in section 4, after specifying all of the requirements in section 3.
 
-3. Specific requirements
+## 3. Specific requirements
 This section contains all of the functional and quality requirements of the system. It 
 gives a detailed description of the system and all its features.
 
 
-4. Prioritization and Release Plan
+## 4. Prioritization and Release Plan
